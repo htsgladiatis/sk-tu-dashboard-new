@@ -200,6 +200,24 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
 @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:34px}.bal{order:-1}}
 @media(max-width:560px){.hero h1{font-size:29px}.wrap{padding:18px 14px 50px}.hdr-in{padding:12px 14px}.bal-amt{font-size:28px}.bal-amt .cur{font-size:12px}}
 @media print{.tgl,.plan-chip{display:none!important}}
+/* ====== EXTRA (декабрь 2026) ====== */
+.fbar.b{background:linear-gradient(135deg,#63a4ff,#2563eb);box-shadow:0 4px 14px rgba(37,99,235,.18)}
+.fbar.v{background:linear-gradient(135deg,#a07bff,#7a3bff);box-shadow:0 4px 14px rgba(139,92,255,.18)}
+.fbar.m{background:linear-gradient(135deg,#3ee6b0,#00a877);box-shadow:0 4px 14px rgba(38,208,124,.18)}
+.tbl tr.tr-total td{background:var(--panel-2);color:var(--txt);font-weight:600;border-top:1px solid var(--line-2)}
+.tbl tr.tr-total td:first-child{color:var(--txt)}
+.tbl .d-flat{color:var(--txt-3);font-weight:500}
+.levers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.lever{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);padding:16px 16px 14px;box-shadow:var(--elev-1)}
+.lever.hot{border-color:rgba(225,131,53,.45);background:linear-gradient(160deg,rgba(225,131,53,.10),transparent 62%),var(--panel)}
+.lever .lh{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.lever h4{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:600;color:var(--txt);margin-bottom:6px}
+.lever p{font-size:12.5px;color:var(--txt-2);line-height:1.5}
+.asum{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px}
+.asum li{font-size:12.5px;color:var(--txt-2);line-height:1.55}
+.asum li b{color:var(--txt)}
+.rules{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.rules li{font-size:12.5px;color:var(--txt-2)}
 </style>
 </head>
 <body>
@@ -214,7 +232,7 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
     <a class="dc-back" href="./index.html" aria-label="Вернуться к маркетинговому дашборду">
       <span class="ix">←</span>Дашборд
     </a>
-    <a class="dc-back" href="./decomposition-november-2026.html" aria-label="Декомпозиция ноября 2026 — предыдущий месяц" style="color:var(--txt-3);background:rgba(255,255,255,.03);border-color:var(--line)">
+    <a class="dc-back" href="./decomposition-november-2026.html" aria-label="Декомпозиция ноября 2026" style="color:var(--txt-3);background:rgba(255,255,255,.03);border-color:var(--line)">
       <span class="ix">▸</span>Ноябрь
     </a>
     <a class="dc-back" href="./plan-year-2026.html" aria-label="Годовой план 2026">
@@ -231,21 +249,22 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
   <div>
     <span class="hero-tag">◈ TU OS v2 · декомпозиция маркетинга</span>
     <h1>Декомпозиция · Декабрь 2026</h1>
-    <p class="lead">План по воронке <b>трафик → заявки → квалы → продажи → выручка</b> с <b>честной атрибуцией</b>. Ноябрь план: Директ 30 ЦЛ на 650&nbsp;000₽ (CPL 21&nbsp;667₽). Задача декабря — удержать CPL ≤ <b>23&nbsp;077₽</b>: МСК 16 + товарная 8 + РСЯ-тест 2 — плюс дожим базы CRM (60 обращений → 9 ЦЛ → 2 сделки).</p>
+    <p class="lead">План по воронке <b>трафик → заявки → квалы → продажи → выручка</b> с <b>честной атрибуцией</b>. Отправная точка: <b>факт ноября</b> (02–22.11, 21 день) 971&nbsp;140₽, 190 заявок, 72 ЦЛ при стоимости ЦЛ 13&nbsp;488₽. Задача декабря: собрать <b>85 ЦЛ</b> и <b>12 сделок</b>, не давая стоимости ЦЛ Директа вырасти выше <b>63&nbsp;333₽</b>.</p>
     <div class="hero-note">
-      <span class="pill">▸ Ноябрь план: Директ 30 ЦЛ на 650&nbsp;000₽</span>
-      <span class="pill">▸ CPL Директа: 21&nbsp;667₽ → план 23&nbsp;077₽</span><span class="pill">▸ План продаж: <b>13 сделок · 195&nbsp;000&nbsp;000₽</b> (вкл. дожим)</span>
+      <span class="pill">▸ Ноябрь факт: Директ 906&nbsp;611₽ → 14 ЦЛ</span>
+      <span class="pill">▸ Стоимость ЦЛ Директа: 64&nbsp;758₽ → план 63&nbsp;333₽</span>
+      <span class="pill">▸ План продаж: <b>12 сделок · 180&nbsp;000&nbsp;000₽</b></span>
       <span class="pill">▸ Средний чек: <b>15&nbsp;000&nbsp;000₽</b> (план)</span>
     </div>
   </div>
   <div class="bal">
     <div class="bal-top">
-      <span class="bal-label">Главный KPI · ЦЛ с Директа</span>
-      <span class="bal-chip">· сезонность · 29 ЦЛ с рекламы</span>
+      <span class="bal-label">Главный KPI · ЦЛ с платных каналов</span>
+      <span class="bal-chip">· Директ 15 · прочие платные 6</span>
     </div>
-    <div class="bal-amt"><span>29</span><span class="cur">ЦЛ с рекламы</span></div>
-    <div class="bal-sub">Ноябрь план <b>34 ЦЛ</b> → декабрь план <b>29 ЦЛ</b> при общем рекламном бюджете <b>640&nbsp;000₽</b>: Директ 600&nbsp;000₽ + Авито 40&nbsp;000₽. Сезонный спад трафика компенсируем дожимом базы.</div>
-    <div class="bal-foot"><span>Ноябрь: <b>34 ЦЛ</b></span><span>Декабрь: <b>29 ЦЛ</b></span></div>
+    <div class="bal-amt"><span>21</span><span class="cur">ЦЛ с рекламы</span></div>
+    <div class="bal-sub">Ноябрь факт <b>17 ЦЛ</b> с платных каналов (Директ 14 + BrainHub 3) → декабрь план <b>21 ЦЛ</b> при бюджете <b>1&nbsp;050&nbsp;000₽</b>. Основной объём декабря дают не деньги, а выставочный дом и дожим базы.</div>
+    <div class="bal-foot"><span>Ноябрь: <b>17 ЦЛ</b></span><span>Декабрь: <b>21 ЦЛ</b></span></div>
   </div>
 </section>
 
@@ -263,15 +282,16 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
     </div>
     <div class="sec-b">
       <div class="kpi-grid">
-        <div class="kpi"><span class="lab">Рекламный бюджет</span><span class="val acc">640 000₽</span><span class="dl up">▲ Директ 600к + Авито 40к</span></div>
-        <div class="kpi"><span class="lab">ЦЛ с рекламы</span><span class="val up">29</span><span class="dl down">▼ −15% к ноябрю (34)</span></div>
-        <div class="kpi"><span class="lab">CPL Директа</span><span class="val">23 077₽</span><span class="dl flat">▸ лимит ноября 21 667₽</span></div>
-        <div class="kpi"><span class="lab">ЦЛ всего (план)</span><span class="val">105</span><span class="dl flat">▸ Директ + Авито + SEO + Выставка + дожим</span></div>
-        <div class="kpi"><span class="lab">Сделок (план)</span><span class="val up">13</span><span class="dl up">▸ ноябрь план 12</span></div>
-        <div class="kpi"><span class="lab">CAC blended</span><span class="val">49 231₽</span><span class="dl flat">▸ бюджет / 13 сделок</span></div>
-        <div class="kpi"><span class="lab">Выручка</span><span class="val up">195 млн₽</span><span class="dl up">▸ чек 15 млн</span></div>
-        <div class="kpi"><span class="lab">ДРР</span><span class="val violet">0,33%</span><span class="dl acc">▸ бюджет / выручка</span></div>
+        <div class="kpi"><span class="lab">Рекламный бюджет</span><span class="val acc">1 050 000₽</span><span class="dl up">▲ Директ 950к · прочие 100к</span></div>
+        <div class="kpi"><span class="lab">ЦЛ с платных каналов</span><span class="val up">21</span><span class="dl up">▲ +24% к ноябрю (17)</span></div>
+        <div class="kpi"><span class="lab">Стоимость ЦЛ Директа</span><span class="val">63 333₽</span><span class="dl flat">▸ ноябрь факт 64 758₽</span></div>
+        <div class="kpi"><span class="lab">ЦЛ всего (план)</span><span class="val">85</span><span class="dl flat">▸ Директ + платные + SEO + выставка + дожим</span></div>
+        <div class="kpi"><span class="lab">Сделок (план)</span><span class="val up">12</span><span class="dl flat">▸ KPI Q4: не меньше 12</span></div>
+        <div class="kpi"><span class="lab">CAC blended</span><span class="val">87 500₽</span><span class="dl up">▸ бюджет / 12 сделок</span></div>
+        <div class="kpi"><span class="lab">Выручка</span><span class="val up">180 млн₽</span><span class="dl up">▸ чек 15 млн (план)</span></div>
+        <div class="kpi"><span class="lab">ДРР</span><span class="val violet">0,58%</span><span class="dl acc">▸ KPI Q4 не выше 0,7%</span></div>
       </div>
+      <p style="margin-top:14px;color:var(--txt-2);font-size:12.5px">Бюджет ниже ноябрьского темпа на 22% в пересчёте на день (33&nbsp;871₽ против 46&nbsp;245₽). Это осознанно: в ноябре каждая следующая неделя давала меньше ЦЛ при большем расходе (CPL 3&nbsp;697 → 5&nbsp;753 → 6&nbsp;506₽). Сначала чиним воронку, объём наращиваем в январе.</p>
     </div>
   </section>
 
@@ -283,10 +303,10 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
         <div class="ix-n">SECTION 02 · PLAN</div>
         <div class="ix-t">Декомпозиция по каналам · честная атрибуция</div>
       </div>
-      <div class="ix-extra">ДИРЕКТ + АВИТО + SEO + ОФЛАЙН</div>
+      <div class="ix-extra">ДИРЕКТ + AVITO + SEO + ОФЛАЙН</div>
     </div>
     <div class="sec-b">
-      <p>План строится по воронке: <b>73&nbsp;050 визитов → 338 заявок → 105 ЦЛ → 13 продаж</b>. Управляемые каналы: <b>Директ, Авито, SEO и Выставочный дом</b> — плюс дожим базы. Цель рекламы: <b>29 ЦЛ</b> (Директ 26 + Авито 3). Бюджет: МСК 360к₽, товарная 200к₽, РСЯ-тест 40к₽.</p>
+      <p>План строится по воронке: <b>58&nbsp;870 визитов → 347 заявок → 85 ЦЛ → 12 продаж</b>. Платные каналы дают 21 ЦЛ (Директ 16 + BrainHub 3 + Avito 1 + посевы 2), бесплатные и почти бесплатные 64 ЦЛ (выставка 25, вх. звонок 16, Instagram и прочее 9, SEO 6, дожим 8). Бюджет Директа: <b>МСК 520к₽ + СПБ 430к₽</b>.</p>
       <div class="tbl-wrap">
         <table class="tbl compact">
           <thead>
@@ -300,50 +320,86 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
           </thead>
           <tbody>
             <tr>
-              <td>Яндекс МСК<span class="meta d-up">план 16 ЦЛ · 2 продажи</span></td>
-              <td class="r">360к₽</td>
-              <td class="r">13&nbsp;000</td>
-              <td class="r">27,7₽</td>
-              <td class="r">0,25%</td>
-              <td class="r">33</td>
-              <td class="r">10,9к₽</td>
-              <td class="r">48%</td>
-              <td class="r">16</td>
-              <td class="r">22,5к₽</td>
-              <td class="r">12,5%</td>
+              <td>Яндекс МСК<span class="meta d-up">план 8 ЦЛ · 2 продажи</span></td>
+              <td class="r">520к₽</td>
+              <td class="r">10&nbsp;000</td>
+              <td class="r">52₽</td>
+              <td class="r">0,27%</td>
+              <td class="r">27</td>
+              <td class="r">19,3к₽</td>
+              <td class="r">30%</td>
+              <td class="r">8</td>
+              <td class="r">65,0к₽</td>
+              <td class="r">22%</td>
               <td class="r">2</td>
-              <td class="r">180к₽</td>
+              <td class="r">260к₽</td>
               <td class="r">15М₽</td>
               <td class="r">30М₽</td>
-              <td class="r">1,2%</td>
+              <td class="r">1,73%</td>
             </tr>
             <tr>
-              <td>Яндекс СПб<span class="meta d-up">план 8 ЦЛ · 1 продажа</span></td>
-              <td class="r">200к₽</td>
-              <td class="r">12&nbsp;500</td>
-              <td class="r">16₽</td>
-              <td class="r">0,20%</td>
-              <td class="r">25</td>
-              <td class="r">8к₽</td>
-              <td class="r">32%</td>
-              <td class="r">8</td>
-              <td class="r">25к₽</td>
-              <td class="r">12,5%</td>
+              <td>Яндекс СПб<span class="meta d-up">план 7 ЦЛ · 1 продажа</span></td>
+              <td class="r">430к₽</td>
+              <td class="r">7&nbsp;170</td>
+              <td class="r">60₽</td>
+              <td class="r">0,21%</td>
+              <td class="r">15</td>
+              <td class="r">28,7к₽</td>
+              <td class="r">47%</td>
+              <td class="r">7</td>
+              <td class="r">61,4к₽</td>
+              <td class="r">14%</td>
               <td class="r">1</td>
-              <td class="r">200к₽</td>
+              <td class="r">430к₽</td>
               <td class="r">15М₽</td>
               <td class="r">15М₽</td>
-              <td class="r">1,33%</td>
+              <td class="r">2,87%</td>
             </tr>
             <tr>
-              <td>РСЯ МСК<span class="meta d-up">план 2 ЦЛ · стоп без лидов</span></td>
+              <td>BrainHub<span class="meta d-up">план 3 ЦЛ · 0 продаж</span></td>
+              <td class="r">15к₽</td>
+              <td class="r">100</td>
+              <td class="r">—</td>
+              <td class="r">12%</td>
+              <td class="r">12</td>
+              <td class="r">1,3к₽</td>
+              <td class="r">25%</td>
+              <td class="r">3</td>
+              <td class="r">5к₽</td>
+              <td class="r">0%</td>
+              <td class="r">0</td>
+              <td class="r">—</td>
+              <td class="r">—</td>
+              <td class="r">0₽</td>
+              <td class="r">—</td>
+            </tr>
+            <tr>
+              <td>Avito<span class="meta d-up">план 1 ЦЛ · 0 продаж</span></td>
+              <td class="r">45к₽</td>
+              <td class="r">400</td>
+              <td class="r">—</td>
+              <td class="r">4,5%</td>
+              <td class="r">18</td>
+              <td class="r">2,5к₽</td>
+              <td class="r">6%</td>
+              <td class="r">1</td>
+              <td class="r">45к₽</td>
+              <td class="r">0%</td>
+              <td class="r">0</td>
+              <td class="r">—</td>
+              <td class="r">—</td>
+              <td class="r">0₽</td>
+              <td class="r">—</td>
+            </tr>
+            <tr>
+              <td>Посевы Telegram<span class="meta d-up">план 2 ЦЛ · 0 продаж</span></td>
               <td class="r">40к₽</td>
-              <td class="r">2&nbsp;000</td>
-              <td class="r">20₽</td>
-              <td class="r">0,20%</td>
-              <td class="r">4</td>
-              <td class="r">10к₽</td>
-              <td class="r">50%</td>
+              <td class="r">1&nbsp;200</td>
+              <td class="r">33₽</td>
+              <td class="r">1,5%</td>
+              <td class="r">18</td>
+              <td class="r">2,2к₽</td>
+              <td class="r">11%</td>
               <td class="r">2</td>
               <td class="r">20к₽</td>
               <td class="r">0%</td>
@@ -353,72 +409,36 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
               <td class="r">0₽</td>
               <td class="r">—</td>
             </tr>
-            <tr class="row-seo">
-              <td>Авито<span class="meta">план 3 ЦЛ · 0 продаж</span></td>
-              <td class="r">40к₽</td>
-              <td class="r">550</td>
-              <td class="r">—</td>
-              <td class="r">4,5%</td>
-              <td class="r">25</td>
-              <td class="r">1,6к₽</td>
-              <td class="r">12%</td>
-              <td class="r">3</td>
-              <td class="r">13,3к₽</td>
-              <td class="r">0%</td>
-              <td class="r">0</td>
-              <td class="r">—</td>
-              <td class="r">—</td>
+            <tr>
+              <td>SEO (органика)<span class="meta d-up">план 6 ЦЛ · 2 продажи</span></td>
               <td class="r">0₽</td>
-              <td class="r">—</td>
-            </tr>
-            <tr class="row-off">
-              <td>SEO (органика)<span class="meta">план 18 ЦЛ · 2 продажи</span></td>
-              <td class="r">0₽</td>
-              <td class="r">45&nbsp;000</td>
+              <td class="r">40&nbsp;000</td>
               <td class="r">—</td>
               <td class="r">0,13%</td>
-              <td class="r">58</td>
+              <td class="r">52</td>
               <td class="r">—</td>
-              <td class="r">31%</td>
-              <td class="r">18</td>
+              <td class="r">12%</td>
+              <td class="r">6</td>
               <td class="r">—</td>
-              <td class="r">11%</td>
+              <td class="r">33%</td>
               <td class="r">2</td>
               <td class="r">—</td>
               <td class="r">15М₽</td>
               <td class="r">30М₽</td>
               <td class="r">0%</td>
             </tr>
-            <tr class="row-off">
-              <td>Instagram<span class="meta">план 5 ЦЛ · 1 сделка</span></td>
-              <td class="r">0₽</td>
-              <td class="r">—</td>
-              <td class="r">—</td>
-              <td class="r">—</td>
-              <td class="r">7</td>
-              <td class="r">—</td>
-              <td class="r">71%</td>
-              <td class="r">5</td>
-              <td class="r">—</td>
-              <td class="r">20%</td>
-              <td class="r">1</td>
-              <td class="r">—</td>
-              <td class="r">15М₽</td>
-              <td class="r">15М₽</td>
-              <td class="r">0%</td>
-            </tr>
             <tr>
-              <td>Выставочный дом<span class="meta">план 30 ЦЛ · 4 продажи</span></td>
+              <td>Выставочный дом<span class="meta d-up">план 25 ЦЛ · 4 продажи</span></td>
               <td class="r">0₽</td>
               <td class="r">—</td>
               <td class="r">—</td>
               <td class="r">—</td>
-              <td class="r">36</td>
+              <td class="r">40</td>
               <td class="r">—</td>
-              <td class="r">83%</td>
-              <td class="r">30</td>
+              <td class="r">63%</td>
+              <td class="r">25</td>
               <td class="r">—</td>
-              <td class="r">13%</td>
+              <td class="r">16%</td>
               <td class="r">4</td>
               <td class="r">—</td>
               <td class="r">15М₽</td>
@@ -426,17 +446,17 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
               <td class="r">0%</td>
             </tr>
             <tr>
-              <td>Вх. звонок<span class="meta">план 12 ЦЛ · 1 сделка</span></td>
+              <td>Вх. звонок<span class="meta d-up">план 16 ЦЛ · 1 сделка</span></td>
               <td class="r">0₽</td>
               <td class="r">—</td>
               <td class="r">—</td>
               <td class="r">—</td>
-              <td class="r">55</td>
+              <td class="r">65</td>
               <td class="r">—</td>
-              <td class="r">22%</td>
-              <td class="r">12</td>
+              <td class="r">25%</td>
+              <td class="r">16</td>
               <td class="r">—</td>
-              <td class="r">8%</td>
+              <td class="r">6%</td>
               <td class="r">1</td>
               <td class="r">—</td>
               <td class="r">15М₽</td>
@@ -444,27 +464,9 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
               <td class="r">0%</td>
             </tr>
             <tr>
-              <td>Прочее (VK, прочие)<span class="meta">план 2 ЦЛ · 0 продаж</span></td>
+              <td>Instagram · прочее<span class="meta d-up">план 9 ЦЛ · 1 сделка</span></td>
               <td class="r">0₽</td>
               <td class="r">—</td>
-              <td class="r">—</td>
-              <td class="r">—</td>
-              <td class="r">35</td>
-              <td class="r">—</td>
-              <td class="r">6%</td>
-              <td class="r">2</td>
-              <td class="r">—</td>
-              <td class="r">0%</td>
-              <td class="r">0</td>
-              <td class="r">—</td>
-              <td class="r">—</td>
-              <td class="r">0₽</td>
-              <td class="r">—</td>
-            </tr>
-            <tr>
-              <td>Дожим базы CRM<span class="meta">план 9 ЦЛ · 2 сделки</span></td>
-              <td class="r">0₽</td>
-              <td class="r">60</td>
               <td class="r">—</td>
               <td class="r">—</td>
               <td class="r">60</td>
@@ -472,63 +474,85 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
               <td class="r">15%</td>
               <td class="r">9</td>
               <td class="r">—</td>
-              <td class="r">22%</td>
-              <td class="r">2</td>
+              <td class="r">11%</td>
+              <td class="r">1</td>
               <td class="r">—</td>
               <td class="r">15М₽</td>
-              <td class="r">30М₽</td>
+              <td class="r">15М₽</td>
               <td class="r">0%</td>
             </tr>
-            <tr class="row-total">
-              <td>ИТОГО · Декабрь (план)</td>
-              <td class="r">640к₽</td>
-              <td class="r">73&nbsp;050</td>
-              <td class="r">8,8₽</td>
-              <td class="r">0,46%</td>
-              <td class="r">338</td>
-              <td class="r">1,9к₽</td>
-              <td class="r">31%</td>
-              <td class="r">105</td>
-              <td class="r">6,1к₽</td>
-              <td class="r">12%</td>
-              <td class="r">13</td>
-              <td class="r">49,2к₽</td>
+            <tr>
+              <td>Дожим базы CRM<span class="meta d-up">план 8 ЦЛ · 1 сделка</span></td>
+              <td class="r">0₽</td>
+              <td class="r">—</td>
+              <td class="r">—</td>
+              <td class="r">—</td>
+              <td class="r">40</td>
+              <td class="r">—</td>
+              <td class="r">20%</td>
+              <td class="r">8</td>
+              <td class="r">—</td>
+              <td class="r">13%</td>
+              <td class="r">1</td>
+              <td class="r">—</td>
               <td class="r">15М₽</td>
-              <td class="r">195М₽</td>
-              <td class="r">0,33%</td>
+              <td class="r">15М₽</td>
+              <td class="r">0%</td>
+            </tr>
+            <tr>
+              <td>ИТОГО · Декабрь (план)<span class="meta d-up">85 ЦЛ · 12 сделок</span></td>
+              <td class="r">1,05М₽</td>
+              <td class="r">58&nbsp;870</td>
+              <td class="r">17,8₽</td>
+              <td class="r">0,59%</td>
+              <td class="r">347</td>
+              <td class="r">3,0к₽</td>
+              <td class="r">24,5%</td>
+              <td class="r">85</td>
+              <td class="r">12,4к₽</td>
+              <td class="r">14,1%</td>
+              <td class="r">12</td>
+              <td class="r">87,5к₽</td>
+              <td class="r">15М₽</td>
+              <td class="r">180М₽</td>
+              <td class="r">0,58%</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="lead" style="margin-top:14px">План продаж на декабрь: <b>13 сделок на 195&nbsp;000&nbsp;000₽</b>. Распределение: <b>МСК 2 · СПБ 1 · SEO 2 · Выставочный дом 4 · Instagram 1 · Вх. звонок 1 · Дожим 2</b>. Суммы в строках — по плановому чеку <b>15&nbsp;000&nbsp;000₽</b>.</p>
+      <p style="margin-top:12px;color:var(--txt-2);font-size:12.5px">План продаж на декабрь: <b>12 сделок на 180&nbsp;000&nbsp;000₽</b>. Распределение: Выставочный дом 4 · МСК 2 · SEO 2 · СПБ 1 · Вх. звонок 1 · Instagram 1 · Дожим 1. Суммы в строках считаются по плановому чеку 15&nbsp;000&nbsp;000₽.</p>
+      <p style="margin-top:8px;color:var(--txt-3);font-size:11.5px">CR%квал взят из факта ноября по каждому каналу: МСК 27% (6 ЦЛ из 22 заявок), СПБ 47% (8 из 17), выставка 96% (26 из 27), вх. звонок 25% (13 из 51), SEO 24% (6 из 25), BrainHub 25% (3 из 12). Плановые значения чуть консервативнее факта.</p>
     </div>
   </section>
 
-  <!-- SECTION 03 · УПРАВЛЕНИЕ ПЛАНОМ -->
-  <section class="sec" id="sec-spb">
+  <!-- SECTION 03 · КОНТРОЛЬ -->
+  <section class="sec" id="sec-control">
     <div class="sec-h">
-      <div class="sec-ix">⚙</div>
+      <div class="sec-ix">◎</div>
       <div class="ix-hd">
-        <div class="ix-n">SECTION 03 · SPB REBUILD</div>
+        <div class="ix-n">SECTION 03 · CONTROL</div>
         <div class="ix-t">Контроль выполнения плана</div>
       </div>
-      <div class="ix-extra">CPL МСК / СПБ · 35К₽</div>
+      <div class="ix-extra">ЕЖЕНЕДЕЛЬНО · РОЛЬ CMO</div>
     </div>
     <div class="sec-b">
-      <p class="lead">Лимит бюджета Директа: <b>600&nbsp;000₽</b>. При целевом CPL <b>23&nbsp;077₽</b> он даёт <b>26 ЦЛ</b>: МСК — <b>360&nbsp;000₽ → 16 ЦЛ</b>, товарная — <b>200&nbsp;000₽ → 8 ЦЛ</b>, РСЯ-тест — <b>40&nbsp;000₽ → 2 ЦЛ</b>. Плюс дожим базы: 60 обращений → 9 ЦЛ → 2 сделки без бюджета.</p>
+      <p>Лимит бюджета Директа <b>950&nbsp;000₽</b>: МСК 520&nbsp;000₽ (Мастер 300к + Поиск 220к), СПБ 430&nbsp;000₽ (Поиск 210к + Товарная 220к). При целевом ЦЛ 63&nbsp;333₽ это 15 ЦЛ. Ещё 6 ЦЛ дают BrainHub, Avito и посевы за 100&nbsp;000₽.</p>
       <div class="tbl-wrap">
         <table class="tbl">
           <thead><tr><th>№</th><th>Контроль</th><th>Действие</th><th class="r">План</th><th>Зона</th></tr></thead>
           <tbody>
-            <tr><td class="num">1</td><td>МСК</td><td>Держать CPL ≤ 23&nbsp;077₽; новогодние ставки</td><td class="r d-up">360к₽ · 16 ЦЛ</td><td>Маркетинг</td></tr>
-            <tr><td class="num">2</td><td>СПБ</td><td>Держать CPL ≤ 23&nbsp;077₽; обрубать хвосты семантики</td><td class="r d-up">200к₽ · 8 ЦЛ</td><td>Маркетинг</td></tr>
-            <tr><td class="num">3</td><td>РСЯ-протокол</td><td>Остановить при 40&nbsp;000₽ без лидов; иначе масштаб</td><td class="r d-up">40к₽ · 2 ЦЛ</td><td>Маркетинг</td></tr>
-            <tr><td class="num">4</td><td>Контрольная точка</td><td>Сверить факт расхода, ЦЛ и CPL после первых двух недель декабря</td><td class="r d-up">13.12</td><td>Маркетинг</td></tr>
-            <tr><td class="num">5</td><td>Дожим базы</td><td>60 накопленных контактов → 9 ЦЛ → 2 сделки; оффер года</td><td class="r d-up">30М₽ без бюджета</td><td>Собственник</td></tr>
+            <tr><td class="num">1</td><td>МСК: пополнение счёта</td><td>Баланс 6,35₽ на 02.12, показов нет. Пополнить не меньше 220&nbsp;000₽ (недельный бюджет)</td><td class="r">520к₽ · 9 ЦЛ</td><td>Собственник</td></tr>
+            <tr><td class="num">2</td><td>МСК: домен объявления</td><td>Объявление № 16618079797 ведёт на msk.sk-tu.ru (82&nbsp;089₽ и 763 клика за 30 дней). Поменять ссылку, кнопку и быстрые ссылки на tu-dom.ru с utm, отправить на модерацию</td><td class="r">до 05.12</td><td>Маркетинг</td></tr>
+            <tr><td class="num">3</td><td>СПБ: ставки</td><td>CPC 207,52₽, самый дорогой клик в проекте. Ставки −15%, минус-слова по отчёту запросов, цель CPC не выше 170₽</td><td class="r">430к₽ · 7 ЦЛ</td><td>Маркетинг</td></tr>
+            <tr><td class="num">4</td><td>Товарная СПБ</td><td>5 лидов на 6&nbsp;817 кликов. Проверить фид и карточки. Если за первую половину месяца 0 ЦЛ при 100&nbsp;000₽, режем вдвое</td><td class="r">220к₽ · 2 ЦЛ</td><td>Маркетинг</td></tr>
+            <tr><td class="num">5</td><td>Аналитика</td><td>Директ видит 124 конверсии за 30 дней, CRM 39 обращений. Настроить цели Метрики, свести расхождение</td><td class="r">до 07.12</td><td>Маркетинг</td></tr>
+            <tr><td class="num">6</td><td>Выставочный дом</td><td>Главный источник ЦЛ при нулевом бюджете: работать все выходные до 30.12, добавить вечерние слоты</td><td class="r">25 ЦЛ · 4 сделки</td><td>Собственник</td></tr>
+            <tr><td class="num">7</td><td>Дожим базы</td><td>100+ недожатых контактов в CRM: рассылка «спецпредложение года» 10-15.12, звонки 18-25.12</td><td class="r">8 ЦЛ · 1 сделка</td><td>Отдел продаж</td></tr>
+            <tr><td class="num">8</td><td>Контрольная точка</td><td>Сверить факт расхода, ЦЛ и стоимость ЦЛ по двум неделям декабря</td><td class="r">14.12</td><td>CMO</td></tr>
+            <tr><td class="num">9</td><td>Итог месяца</td><td>Сравнить факт с планом, пересобрать план января</td><td class="r">05.01.2027</td><td>CMO</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="lead" style="margin-top:14px">Итог плана: <b>600к₽ Директа → 26 ЦЛ</b> при CPL <b>23 077₽</b>: МСК 360к₽ → 16 ЦЛ, товарная 200к₽ → 8 ЦЛ, РСЯ 40к₽ → 2 ЦЛ. Отдельно: Авито 40к₽ → 3 ЦЛ, дожим базы → 9 ЦЛ / 2 сделки.</p>
     </div>
   </section>
 
@@ -540,32 +564,32 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
         <div class="ix-n">SECTION 04 · FUNNEL</div>
         <div class="ix-t">Воронка декабря · blended</div>
       </div>
-      <div class="ix-extra">ВСЕ КАНАЛЫ</div>
+      <div class="ix-extra">58 870 → 347 → 85 → 12</div>
     </div>
     <div class="sec-b">
       <div class="funnel">
-        <div class="fstep"><span class="fl">Трафик</span><div class="fbar" style="width:100%">73 050</div><span class="fconv">—</span></div>
-        <div class="fstep"><span class="fl">Заявки</span><div class="fbar" style="width:42%">338</div><span class="fconv">CR <b>0,46%</b></span></div>
-        <div class="fstep"><span class="fl">Квалы (ЦЛ)</span><div class="fbar v" style="width:24%">105</div><span class="fconv">CR <b>31%</b></span></div>
-        <div class="fstep"><span class="fl">Сделки</span><div class="fbar m" style="width:12%">13</div><span class="fconv">CR <b>12%</b></span></div>
-        <div class="fstep"><span class="fl">Выручка</span><div class="fbar m" style="width:70%">195 млн₽</div><span class="fconv">ДРР <b>0,33%</b></span></div>
+        <div class="fstep"><span class="fl">Трафик</span><div class="fbar" style="width:100%">58 870</div><span class="fconv">CPC <b>17,8₽</b></span></div>
+        <div class="fstep"><span class="fl">Заявки</span><div class="fbar b" style="width:62%">347</div><span class="fconv">CR <b>0,59%</b></span></div>
+        <div class="fstep"><span class="fl">Квалы (ЦЛ)</span><div class="fbar v" style="width:26%">85</div><span class="fconv">CR <b>24,5%</b></span></div>
+        <div class="fstep"><span class="fl">Сделки</span><div class="fbar m" style="width:12%">12</div><span class="fconv">CR <b>14,1%</b></span></div>
+        <div class="fstep"><span class="fl">Выручка</span><div class="fbar m" style="width:70%">180 млн₽</div><span class="fconv">ДРР <b>0,58%</b></span></div>
       </div>
 
-      <div class="eyebrow">Декабрь · план vs ноябрь-план</div>
+      <div class="eyebrow">Декабрь план против факта ноября</div>
       <div class="charts-3">
         <div class="chart-card">
-          <h3>ЦЛ с рекламы · август vs сентябрь</h3>
-          <div class="sub">Ключевая метрика: 34 → 29 · Директ 26 / Avito 3</div>
+          <h3>ЦЛ с платных каналов</h3>
+          <div class="sub">Ноябрь факт 17 → план 21 · Директ 15 / прочие 6</div>
           <div class="cht"><canvas id="chDirect"></canvas></div>
         </div>
         <div class="chart-card">
-          <h3>CPL Директа · динамика</h3>
-          <div class="sub">Лимит CPL декабря: 23 077₽</div>
+          <h3>Стоимость ЦЛ Директа</h3>
+          <div class="sub">Ноябрь 64 758₽ → лимит декабря 63 333₽</div>
           <div class="cht"><canvas id="chCpl"></canvas></div>
         </div>
         <div class="chart-card">
-          <h3>Бюджет vs Выручка</h3>
-          <div class="sub">ДРР 0,33% · чек 15 млн₽</div>
+          <h3>Бюджет против выручки</h3>
+          <div class="sub">ДРР 0,58% · чек 15 млн₽ (план)</div>
           <div class="cht"><canvas id="chMoney"></canvas></div>
         </div>
       </div>
@@ -573,117 +597,103 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
   </section>
 
   <!-- SECTION 05 · ДОПУЩЕНИЯ -->
-  <section class="sec" id="sec-assump">
+  <section class="sec" id="sec-assum">
     <div class="sec-h">
-      <div class="sec-ix">⚠</div>
+      <div class="sec-ix">◇</div>
       <div class="ix-hd">
         <div class="ix-n">SECTION 05 · ASSUMPTIONS</div>
-        <div class="ix-t">Допущения CMO — от них зависит план</div>
+        <div class="ix-t">Допущения CMO · от них зависит план</div>
       </div>
-      <div class="ix-extra">ПРОВЕРИТЬ ПЕРЕД СОГЛАСОВАНИЕМ</div>
+      <div class="ix-extra">6 ДОПУЩЕНИЙ</div>
     </div>
     <div class="sec-b">
-      <div class="assump-grid">
-        <div class="acard">
-          <div class="an">A1 · 26 ЦЛ с Директа = МСК 16 + товарная 8</div>
-          <p>Ноябрь строится от лимита 650к₽ (CPL 21 667₽). МСК 360к₽ → 16 ЦЛ, товарная 200к₽ → 8 ЦЛ, РСЯ-тест 40к₽ → 2 ЦЛ. Итого Директ = 26 ЦЛ, плюс 3 ЦЛ от Авито и 9 ЦЛ дожима базы.</p>
-        </div>
-        <div class="acard">
-          <div class="an">A2 · Честная атрибуция — новая норма</div>
-          <p>Директ = только utm-привязанные ЦЛ. «Яндекс.Органика без UTM-кампании» (август: 10 лидов / 3 ЦЛ СПб) — это SEO, не Директ. Разметка этих лидов переносит их в канал SEO и делает CPL Директа честным.</p>
-        </div>
-        <div class="acard">
-          <div class="an">A3 · Средний чек 15М₽ (план; факт сентября 16,2М₽)</div>
-          <p>По отчёту ОП: сентябрь — 9 сделок на 145 981 273₽, чек 16,2М₽. Декабрь осторожно: чек 15М₽, 13 сделок и 195М₽.</p>
-        </div>
-        <div class="acard">
-          <div class="an">A4 · План продаж 13 сделок — распределение каналов</div>
-          <p>План продаж на декабрь: <b>13 сделок</b>. Распределение: <b>1 Instagram + 4 Выставочный дом + 2 Директ МСК + 1 Директ СПб + 2 SEO + 1 Вх. звонок + 2 Дожим</b>. Конверсия ЦЛ→сделка 12% — держим уровень осени.</p>
-        </div>
-        <div class="acard">
-          <div class="an">A5 · План по управляемым каналам — декабрь</div>
-          <p>Фиксируем: <b>Директ 26 + Авито 3 + SEO 18 + Выставочный дом 30 = 77 ЦЛ</b>, плюс Вх. звонок 12, Instagram 5, Прочее 2 и Дожим 9 — итого <b>105 ЦЛ</b>. Продажи: <b>4 Выставочный дом + 2 SEO + 2 Директ МСК + 1 Директ СПб + 1 Instagram + 1 Вх. звонок + 2 Дожим = 13 сделок</b>. Выставка зимой работает — план 30. SEO: ноябрь план 20 — декабрь 18 (сезонность).</p>
-        </div>
-        <div class="acard">
-          <div class="an">A6 · Директ: лимит CPL 23 077₽ · бюджет 640к₽</div>
-          <p>Рекламный бюджет декабря: Директ <b>600к₽</b> + Авито <b>40к₽</b> = <b>640к₽</b>. Лимит CPL — <b>23 077₽</b>; объём от лимита. Распределение: МСК 360к₽, товарная 200к₽, РСЯ-тест 40к₽ с правилом остановки, Авито 40к₽.</p>
-        </div>
-        <div class="acard warn">
-          <div class="an">A7 · Риск: декабрьская сезонность трафика</div>
-          <p>В декабре трафик традиционно проседает — план уже заложил −7% визитов к ноябрю. После 13.12 сверяем факт с лимитом: не вписались — срезаем бюджет, цель не правим. Страховка плана — дожим базы (не зависит от сезона).</p>
-        </div>
-      </div>
+      <ol class="asum">
+        <li><b>Чек 15&nbsp;000&nbsp;000₽ это план, а не факт.</b> Канон факта проекта 6&nbsp;458&nbsp;000₽. Если считать по канону, выручка плана будет 77,5 млн₽, ДРР 1,35% и план выйдет за лимит Q4 0,7%. Значит план опирается на крупные комплекты, и это первое, что нужно проверить по факту декабря.</li>
+        <li><b>Выставка даст 25 ЦЛ.</b> В ноябре 26 ЦЛ за 21 день. В декабре выходных больше, но с 25.12 люди уходят в праздники. Если выставка даст 18, общий план падает до 78 ЦЛ.</li>
+        <li><b>МСК вернётся в показы в первые дни декабря.</b> Каждый день простоя стоит примерно одного обращения и трети ЦЛ. Неделя простоя это минус 2 ЦЛ из плана.</li>
+        <li><b>Домен объявления поменяют до 05.12.</b> Пока 82&nbsp;089₽ в месяц уходят на сайт без счётчика, мы не видим ни трафика, ни конверсий с этой части поиска.</li>
+        <li><b>Сезонность декабря не подтверждена данными.</b> Истории за декабрь в проекте нет, дашборд начинается с июля 2026. Все сезонные утверждения в этом плане это гипотезы с датой проверки, а не факт.</li>
+        <li><b>Стоимость ЦЛ Директа удержим на 63 333₽.</b> В ноябре клик дорожал каждую неделю (CPC 21₽ в июле, 58,51₽ в ноябре). Если ставки продолжат расти такими темпами, при том же бюджете получим 10-11 ЦЛ вместо 15.</li>
+      </ol>
     </div>
   </section>
 
   <!-- SECTION 06 · РЫЧАГИ -->
   <section class="sec" id="sec-levers">
     <div class="sec-h">
-      <div class="sec-ix">⚙</div>
+      <div class="sec-ix">⚡</div>
       <div class="ix-hd">
         <div class="ix-n">SECTION 06 · LEVERS</div>
         <div class="ix-t">Что делаем, чтобы выполнить план</div>
       </div>
-      <div class="ix-extra">ДЕЙСТВИЯ · ПРИОРИТЕТ</div>
+      <div class="ix-extra">3 БЛОКЕРА + 4 КАМПАНИИ</div>
     </div>
     <div class="sec-b">
-      <div class="tbl-wrap">
+      <div class="levers">
+        <div class="lever hot"><div class="lh">Блокер 1 · деньги</div><h4>Пополнить МСК</h4><p>На счёте 6,35₽, «до остановки кампаний 0 дней». Нужно не меньше 220&nbsp;000₽, иначе декабрь начинается с нуля показов.</p></div>
+        <div class="lever hot"><div class="lh">Блокер 2 · домен</div><h4>Объявление № 16618079797</h4><p>Ведёт на msk.sk-tu.ru вместо tu-dom.ru. Правка ссылки, кнопки и быстрых ссылок, затем модерация.</p></div>
+        <div class="lever hot"><div class="lh">Блокер 3 · аналитика</div><h4>Цели Метрики</h4><p>124 конверсии в Директе против 39 обращений в CRM. Пока цели не работают, оптимизация идёт по кликам, а не по заявкам.</p></div>
+      </div>
+      <div class="tbl-wrap" style="margin-top:14px">
         <table class="tbl">
-          <thead><tr><th>№</th><th>Рычаг</th><th>Канал</th><th>Действие</th><th class="r">Эффект</th><th>Зона</th></tr></thead>
+          <thead><tr><th>Кампания</th><th class="r">Бюджет</th><th class="r">Кап в день</th><th>Что меняем</th></tr></thead>
           <tbody>
-            <tr><td class="num">1</td><td>Лимит МСК</td><td>МСК</td><td>Новогодние ставки, обрубать хвосты семантики</td><td class="r d-up">CPL 66,3к → 23к</td><td>Маркетинг</td></tr>
-            <tr><td class="num">2</td><td>Лимит СПБ</td><td>СПБ</td><td>Товарная: держать CPL, UTM 710722754 уже вмержен</td><td class="r d-up">CPL 57,7к → 25к</td><td>Маркетинг</td></tr>
-            <tr><td class="num">3</td><td>РСЯ-протокол</td><td>МСК</td><td>Остановить при 40к₽ без лидов</td><td class="r d-up">−40к₽ потерь</td><td>Маркетинг</td></tr>
-            <tr><td class="num">4</td><td>CTA-сдвиг</td><td>Директ</td><td>Основная конверсия = запись на выставку/экскурсию (Выставка дала 31% ЦЛ сентября)</td>
-            <tr><td class="num">5</td><td>Дожим базы</td><td>Все</td><td>60 накопленных контактов → 9 ЦЛ → 2 сделки, оффер года</td><td class="r d-up">+30М₽ без бюджета</td><td>Собственник + Маркетинг</td></tr>
-            <tr><td class="num">6</td><td>Новогодний оффер</td><td>Все</td><td>«Дом к Новому году» + дедлайн по договору (декабрь — подарки решают)</td><td class="r d-up">↑ CR сделка</td><td>Собственник</td></tr>
+            <tr><td>Каркас кат. Мастер. МСК. OK.<span class="meta d-flat">708854686</span></td><td class="r">300к₽</td><td class="r">10 000₽</td><td>Оставляем, ставки не поднимаем: CPC 52₽ уже в 1,8 раза выше августовского</td></tr>
+            <tr><td>Каркас. Поиск. МСК.<span class="meta d-flat">115397956</span></td><td class="r">220к₽</td><td class="r">7 200₽</td><td>Меняем домен объявления, чистим запросы минус-словами</td></tr>
+            <tr><td>Каркас. Поиск. СПб. (копия)<span class="meta d-flat">715595976</span></td><td class="r">210к₽</td><td class="r">6 800₽</td><td>Ставки −15%, режем запросы без конверсий, цель CPC не выше 170₽</td></tr>
+            <tr><td>Товарная tu-dom.ru<span class="meta d-flat">715595895</span></td><td class="r">220к₽</td><td class="r">7 100₽</td><td>Фид и карточки; при 0 ЦЛ за половину месяца бюджет вдвое меньше</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 07 · СБОР ДАННЫХ -->
+  <!-- SECTION 07 · ДАННЫЕ -->
   <section class="sec" id="sec-data">
     <div class="sec-h">
-      <div class="sec-ix">▤</div>
+      <div class="sec-ix">⌗</div>
       <div class="ix-hd">
         <div class="ix-n">SECTION 07 · DATA PIPELINE</div>
         <div class="ix-t">Сбор и контроль данных декабря</div>
       </div>
-      <div class="ix-extra">КОНВЕЙЕР · КАЖДЫЙ ПОНЕДЕЛЬНИК</div>
+      <div class="ix-extra">ЧТО ПРОВЕРЯЕМ И КОГДА</div>
     </div>
     <div class="sec-b">
-      <p class="lead">Недельный конвейер декабря: выгрузки Директ по двум кабинетам, Вебмастер, Метрика и amoCRM → проверка атрибуции → сборка недельного среза → валидация → публикация.</p>
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>Неделя</th><th>Период</th><th>Месяц</th><th>Действие</th></tr></thead>
+          <thead><tr><th>Проверка</th><th>Как смотрим</th><th class="r">Дата</th></tr></thead>
           <tbody>
-            <tr><td class="num">w25</td><td class="num">30.11–06.12</td><td>Декабрь</td><td>Черновик m2026_12 + сбор декабря</td></tr>
-            <tr><td class="num">w26</td><td class="num">07.12–13.12</td><td>Декабрь</td><td>Контрольная точка (13.12): сверка CPL с лимитом</td></tr>
-            <tr><td class="num">w27</td><td class="num">14.12–20.12</td><td>Декабрь</td><td>Сбор по регламенту СПб (13.12): решение подтверждено, дожим по плану</td></tr>
-            <tr><td class="num">w28</td><td class="num">21.12–27.12</td><td>Декабрь</td><td>Сбор по регламенту</td></tr>
-            <tr><td class="num">w29</td><td class="num">28.12–03.01</td><td>Год</td><td>Закрытие года: m2026_12 финал + годовой отчёт</td></tr>
-            <tr></tr>
+            <tr><td>Пополнен ли МСК, ушло ли объявление на модерацию, есть ли цели в Метрике</td><td>кабинет Директа + Метрика</td><td class="r">07.12</td></tr>
+            <tr><td>Стоимость ЦЛ и CPC по каждая кампании за две недели</td><td>дашборд по неделям</td><td class="r">14.12</td></tr>
+            <tr><td>Гипотеза: после 20.12 спрос падает, CPC тоже падает</td><td>сравнить CPC и CTR недель 3 и 4</td><td class="r">05.01.2027</td></tr>
+            <tr><td>Гипотеза: в праздники заявок мало, но клик дешёвый (ретаргет)</td><td>заявки и CPC 31.12-08.01</td><td class="r">09.01.2027</td></tr>
+            <tr><td>Гипотеза: объявления с новогодним оффером дают CTR выше</td><td>A/B на двух объявлениях в МСК-поиске</td><td class="r">15.12.2026</td></tr>
+            <tr><td>Полные данные ноября (23-30.11) и декабря войдут в дашборд</td><td>пересборка блоков w24-w27 и m2026_12</td><td class="r">еженедельно</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="lead" style="margin-top:14px">Регламент (как в августе): <b>1)</b> выгрузки Директ МСК+СПБ (по объявлениям, без строки «Итого»!), Вебмастер (запросы + страницы), Метрика «Источники, сводка», amoCRM (multi-block JSON); <b>2)</b> parse-скрипты из корня; <b>3)</b> сборка weeks{} с Σ-инвариантами; <b>4)</b> валидация: <span class="num">node scripts/validate_week.js wN</span> / <span class="num">node scripts/validate_month.js m2026_12</span>; <b>5)</b> bump TU_CACHE в sw.js; <b>6)</b> push + verify-live (curl с cache-buster).</p>
+      <div class="eyebrow">Правила остановки декабря</div>
+      <ul class="rules">
+        <li>Кампания без единого ЦЛ при расходе 30&nbsp;000₽ останавливается.</li>
+        <li>CPC выше 250₽ в поиске две недели подряд: ставки минус 20%.</li>
+        <li>Отказы выше 50% по кампании: проверка объявлений и посадочной страницы.</li>
+        <li>Любой новый канал запускается только с датой проверки и метрикой успеха.</li>
+        <li>В неделю меняем не больше двух параметров на кампанию, иначе не понять, что сработало.</li>
+      </ul>
     </div>
   </section>
 
   <!-- FINAL -->
   <div class="final">
     <div class="ft">◈ Итог CMO · Декабрь 2026 (план)</div>
-    <p>План <b>13 сделок при общем рекламном бюджете 640&nbsp;000₽ и ДРР 0,33%</b> (выручка 195М₽ по чеку 15М₽; план ноября: <b>12 сделок</b> — 5 Выставочный дом, 2 SEO, 2 Директ МСК, 1 Директ СПб, 1 Instagram, 1 Вх. звонок). Фиксируем управляемые каналы: <b>Директ 26 + Авито 3 + SEO 18 + Выставочный дом 30 = 77 ЦЛ</b>, плюс Вх. звонок 12, Instagram 5, Прочее 2 и Дожим 9 — итого <b>105 ЦЛ</b>. Главная метрика месяца — <b>CPL Директа ≤ 23 077₽</b> и <b>дожим базы: 60 → 9 → 2</b>. Продажи: <b>13 сделок</b> — 4 Выставочный дом, 2 SEO, 2 Директ МСК, 1 Директ СПб, 1 Instagram, 1 Вх. звонок, 2 Дожим. МСК — приоритет (лимит 360к₽); товарная держит лимит 200к₽. Контрольная точка 13.12: не вписались в CPL — срезаем бюджет, цель не правим. Новогодний оффер — главный рычаг конверсии.</p>
+    <p>План <b>85 ЦЛ и 12 сделок при бюджете 1&nbsp;050&nbsp;000₽ и ДРР 0,58%</b> (выручка 180 млн₽ по плановому чеку 15 млн₽). Отправная точка: ноябрь 971&nbsp;140₽, 190 заявок, 72 ЦЛ, стоимость ЦЛ 13&nbsp;488₽. Главная метрика месяца: <b>стоимость ЦЛ Директа не выше 63&nbsp;333₽</b> при росте CPC, который за пять месяцев дал 21₽ → 58,51₽. Три блокера решаются в первые пять дней: деньги на МСК, домен объявления № 16618079797, цели Метрики. Если блокеры не закрыты, план уходит вниз на 3-4 ЦЛ, и это факт, а не риск.</p>
     <div class="chain">
-      <span class="cstep">640&nbsp;000₽ бюджет</span><span class="carr">→</span>
-      <span class="cstep">73&nbsp;050 трафик</span><span class="carr">→</span>
-      <span class="cstep">338 заявок</span><span class="carr">→</span>
-      <span class="cstep">105 квалов</span><span class="carr">→</span>
-      <span class="cstep">29 ЦЛ с рекламы</span><span class="carr">→</span>
-      <span class="cstep">13 сделок</span><span class="carr">→</span>
-      <span class="cstep">195 млн₽</span>
+      <span class="cstep">1&nbsp;050&nbsp;000₽ бюджет</span><span class="carr">→</span>
+      <span class="cstep">58&nbsp;870 трафик</span><span class="carr">→</span>
+      <span class="cstep">347 заявок</span><span class="carr">→</span>
+      <span class="cstep">85 квалов</span><span class="carr">→</span>
+      <span class="cstep">12 сделок</span><span class="carr">→</span>
+      <span class="cstep">180 млн₽</span>
     </div>
   </div>
 
@@ -694,38 +704,36 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
   <div class="footer-in">
     <div>
       <b>СК «Тёплый угол» · Декомпозиция маркетинга</b><br>
-      План: Директ 26 + Авито 3 + SEO 18 + Выставочный дом 30 = 77 ЦЛ · Продажи 13 · Декабрь 2026 · TU OS v2
+      План: Директ 15 + прочие платные 6 + SEO 6 + Выставка 25 + Вх. звонок 16 + Instagram 9 + Дожим 8 = 85 ЦЛ · Сделок 12 · Декабрь 2026 · TU OS v2
     </div>
     <div class="r">
       <b>Источники данных</b>
-      База: ноябрь 2026 план (30 ЦЛ Директа · 106 ЦЛ всего · 12 сделок на 180М₽ · чек 15М₽)<br>
-      Контроль декабря: лимит 600к₽ · CPL 23 077₽ · КТ 13.12 · дожим базы · роль CMO L99</div>
+      База: факт ноября 2026 (02-22.11, 21 день): 971&nbsp;140₽ · 190 заявок · 72 ЦЛ · CPL 5&nbsp;111₽<br>
+      Кабинеты на 02.12: МСК баланс 6,35₽ · CPC 52,29₽ · 124 конверсии за 30 дней; СПБ баланс 16&nbsp;142,31₽ · CPC 207,52₽</div>
   </div>
 </footer>
 
 <script>
-// theme toggle
 const tgl=document.getElementById('tgl'),tglK=document.getElementById('tglK'),root=document.documentElement;
 function setTheme(t){root.setAttribute('data-theme',t);tgl.setAttribute('aria-checked',t==='light');tglK.textContent=t==='light'?'☀️':'🌙'}
 tgl.addEventListener('click',()=>setTheme(root.getAttribute('data-theme')==='light'?'dark':'light'));
 setTheme('light');
 
-// charts
 const mono={family:"'JetBrains Mono',monospace"};
-const acc='#E18335',violet='#8b5cff',up='#26d07c',down='#e23048',line='#d2dae8';
+const acc='#E18335',up='#26d07c',line='#d2dae8';
 Chart.defaults.font.family="'Inter',sans-serif";Chart.defaults.color='#48566e';
 
-new Chart(chDirect,{type:'bar',data:{labels:['Ноябрь (план)','Декабрь (план)'],
-  datasets:[{data:[34,29],backgroundColor:[line,up],borderRadius:8,borderSkipped:false,barThickness:56}]},
+new Chart(chDirect,{type:'bar',data:{labels:['Ноябрь (факт)','Декабрь (план)'],
+  datasets:[{data:[17,21],backgroundColor:[line,up],borderRadius:8,borderSkipped:false,barThickness:56}]},
   options:{plugins:{legend:{display:false}},scales:{y:{beginAtZero:true,ticks:{font:mono},grid:{color:'rgba(0,0,0,.05)'}},x:{grid:{display:false},ticks:{font:mono}}}}});
 
-new Chart(chCpl,{type:'bar',data:{labels:['Ноябрь (план)','Декабрь (план)'],
-  datasets:[{data:[21667,23077],backgroundColor:['#e23048',up],borderRadius:8,borderSkipped:false,barThickness:56}]},
+new Chart(chCpl,{type:'bar',data:{labels:['Ноябрь (факт)','Декабрь (план)'],
+  datasets:[{data:[64758,63333],backgroundColor:['#e23048',up],borderRadius:8,borderSkipped:false,barThickness:56}]},
   options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y.toLocaleString('ru-RU')+'₽'}}},
   scales:{y:{beginAtZero:true,ticks:{callback:v=>(v/1000)+'к₽',font:mono},grid:{color:'rgba(0,0,0,.05)'}},x:{grid:{display:false},ticks:{font:mono}}}}});
 
 new Chart(chMoney,{type:'bar',data:{labels:['Бюджет','Выручка'],
-  datasets:[{data:[0.64,195],backgroundColor:[acc,up],borderRadius:10,borderSkipped:false,barThickness:70}]},
+  datasets:[{data:[1.05,180],backgroundColor:[acc,up],borderRadius:10,borderSkipped:false,barThickness:70}]},
   options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.parsed.y+' млн₽'}}},
   scales:{y:{beginAtZero:true,ticks:{callback:v=>v+' млн',font:mono},grid:{color:'rgba(0,0,0,.05)'}},x:{grid:{display:false},ticks:{font:mono}}}}});
 </script>
